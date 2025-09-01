@@ -1,0 +1,5 @@
+{
+  "name": "Vibe Code",
+  "description": "A web application for managing project-based documents. It allows users to create projects, upload, view, download, and organize documents within each project, with support for different user roles and search functionality.",
+  "requestFramePermissions": []
+}
